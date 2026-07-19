@@ -1,0 +1,2568 @@
+{
+  "version": "1.2",
+  "last_updated": "2026-06-29",
+  "total_gestures": 50,
+  "gestures": [
+    {
+      "gesture_id": "thumbs_up",
+      "name_zh": "点赞/竖大拇指",
+      "name_en": "Thumbs Up",
+      "category": "positive",
+      "emoji": "👍",
+      "countries": [
+        "AE",
+        "AU",
+        "EU",
+        "IN",
+        "NG",
+        "NZ",
+        "RU",
+        "SA",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Good, approval, OK",
+        "UK": "Good, approval, OK",
+        "EU": "Good, approval, OK",
+        "RU": "Good, approval, OK",
+        "IN": "Good, approval, OK",
+        "AU": "Good, approval, OK",
+        "NZ": "Good, approval, OK"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "AE",
+        "SA",
+        "NG"
+      ],
+      "description_zh": "表示赞同、很好、OK的意思。但在中东(阿联酋、沙特)和西非(尼日利亚)是严重侮辱手势(等同于竖中指)。",
+      "description_en": "Means approval or 'good job'. BUT in Middle East (UAE, Saudi) and West Africa (Nigeria), it's a severe insult (equivalent to middle finger).",
+      "image_url": "",
+      "tags": [
+        "positive",
+        "common",
+        "dangerous_in_some_regions"
+      ],
+      "meanings_zh": {
+        "US": "好、赞同、OK",
+        "UK": "好、赞同、OK",
+        "EU": "好、赞同、OK",
+        "RU": "好、赞同、OK",
+        "IN": "好、赞同、OK",
+        "AU": "好、赞同、OK",
+        "NZ": "好、赞同、OK"
+      }
+    },
+    {
+      "gesture_id": "thumbs_down",
+      "name_zh": "倒赞/拇指向下",
+      "name_en": "Thumbs Down",
+      "category": "negative",
+      "emoji": "👎",
+      "countries": [
+        "EU",
+        "GR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Disapproval, bad",
+        "UK": "Disapproval, bad",
+        "EU": "Disapproval, bad",
+        "GR": "Can be used as a threat gesture"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "GR"
+      ],
+      "description_zh": "表示不同意、差评。在希腊可能被用作威胁手势。",
+      "description_en": "Means disapproval or 'thumbs down'. In Greece, it can be used as a threat.",
+      "image_url": "",
+      "tags": [
+        "negative",
+        "common"
+      ],
+      "meanings_zh": {
+        "US": "不赞同、差评",
+        "UK": "不赞同、差评",
+        "EU": "不赞同、差评",
+        "GR": "可能被用作威胁手势"
+      }
+    },
+    {
+      "gesture_id": "ok_sign",
+      "name_zh": "OK手势",
+      "name_en": "OK Sign",
+      "category": "positive",
+      "emoji": "👌",
+      "countries": [
+        "AU",
+        "BR",
+        "DE",
+        "EU",
+        "FR",
+        "TR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "OK, good, perfect",
+        "UK": "OK, good, perfect",
+        "EU": "OK, good, perfect",
+        "AU": "OK, good, perfect"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "BR",
+        "DE",
+        "TR",
+        "FR"
+      ],
+      "description_zh": "在美国表示OK、很好。但在巴西、德国、土耳其是侮辱性手势(等同于竖中指)。在法国表示'零'或'毫无价值'。",
+      "description_en": "In US means OK. BUT in Brazil, Germany, Turkey it's equivalent to middle finger! In France it means 'zero' or 'worthless'.",
+      "image_url": "",
+      "tags": [
+        "positive",
+        "dangerous_in_some_regions",
+        "misunderstanding"
+      ],
+      "meanings_zh": {
+        "US": "OK、好、完美",
+        "UK": "OK、好、完美",
+        "EU": "OK、好、完美",
+        "AU": "OK、好、完美"
+      }
+    },
+    {
+      "gesture_id": "peace_sign",
+      "name_zh": "和平手势/V字手势",
+      "name_en": "Peace Sign / V Sign",
+      "category": "positive",
+      "emoji": "✌️",
+      "countries": [
+        "AU",
+        "EU",
+        "NZ",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Peace, victory, 'V for Vendetta'",
+        "UK": "Peace, victory (palm OUT)",
+        "EU": "Peace, victory",
+        "AU": "Peace, victory",
+        "NZ": "Peace, victory"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "UK",
+        "AU",
+        "NZ"
+      ],
+      "description_zh": "掌心向外表示和平或胜利。但在英国、澳大利亚、新西兰，如果掌心向内(手背朝向对方)，是严重侮辱手势(等同于竖中指)。",
+      "description_en": "Palm OUT = peace/victory. BUT in UK, Australia, New Zealand, if palm is facing YOU (back of hand to the other person), it's a severe insult (equivalent to middle finger)!",
+      "image_url": "",
+      "tags": [
+        "positive",
+        "context_dependent",
+        "famous_misunderstanding"
+      ],
+      "meanings_zh": {
+        "US": "和平、胜利、'V字仇杀队'",
+        "UK": "和平、胜利（手心朝外）",
+        "EU": "和平、胜利",
+        "AU": "和平、胜利",
+        "NZ": "和平、胜利"
+      }
+    },
+    {
+      "gesture_id": "middle_finger",
+      "name_zh": "竖中指",
+      "name_en": "Middle Finger",
+      "category": "rude",
+      "emoji": "🖕",
+      "countries": [
+        "AU",
+        "BR",
+        "EU",
+        "NZ",
+        "UK",
+        "US",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "F*** you (severe insult)",
+        "UK": "F*** you (severe insult)",
+        "EU": "F*** you (severe insult)",
+        "AU": "F*** you (severe insult)",
+        "NZ": "F*** you (severe insult)",
+        "BR": "F*** you (severe insult)",
+        "ZA": "F*** you (severe insult)"
+      },
+      "danger_level": "dangerous",
+      "danger_countries": [
+        "US",
+        "UK",
+        "AU",
+        "NZ",
+        "BR",
+        "ZA",
+        "EU"
+      ],
+      "description_zh": "全球通用的侮辱性手势，表示'去你的'。在任何国家都不要使用！",
+      "description_en": "Universal insult meaning 'f*** you'. NEVER use this gesture in any country!",
+      "image_url": "",
+      "tags": [
+        "rude",
+        "universal",
+        "avoid"
+      ],
+      "meanings_zh": {
+        "US": "去你的（严重侮辱）",
+        "UK": "去你的（严重侮辱）",
+        "EU": "去你的（严重侮辱）",
+        "AU": "去你的（严重侮辱）",
+        "NZ": "去你的（严重侮辱）",
+        "BR": "去你的（严重侮辱）",
+        "ZA": "去你的（严重侮辱）"
+      }
+    },
+    {
+      "gesture_id": "horns_sign",
+      "name_zh": "角手势/恶魔角",
+      "name_en": "Horns Sign / Devil Horns",
+      "category": "neutral",
+      "emoji": "🤘",
+      "countries": [
+        "AU",
+        "EU",
+        "IT",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Rock on! (music)",
+        "UK": "Rock on! (music)",
+        "EU": "Rock on! (music)",
+        "AU": "Rock on! (music)",
+        "IT": "Your spouse is cheating on you! (insult)"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "IT"
+      ],
+      "description_zh": "在欧美表示摇滚音乐。但在意大利，它表示'你老婆给你戴绿帽了'，是严重侮辱！",
+      "description_en": "In US/UK/EU means 'rock on!' (music). BUT in Italy it means 'your wife is cheating on you' (severe insult)!",
+      "image_url": "",
+      "tags": [
+        "music",
+        "dangerous_in_italy",
+        "context_dependent"
+      ],
+      "meanings_zh": {
+        "US": "摇滚！（音乐）",
+        "UK": "摇滚！（音乐）",
+        "EU": "摇滚！（音乐）",
+        "AU": "摇滚！（音乐）",
+        "IT": "你的伴侣出轨了！（侮辱）"
+      }
+    },
+    {
+      "gesture_id": "fig_sign",
+      "name_zh": "fig手势/拇指夹拳",
+      "name_en": "Fig Sign / Mano Figa",
+      "category": "rude",
+      "emoji": "🤏",
+      "countries": [
+        "BR",
+        "ES",
+        "IT",
+        "PT"
+      ],
+      "meanings": {
+        "IT": "Good luck (apotropaic)",
+        "PT": "Good luck (apotropaic)",
+        "BR": "Good luck (apotropaic)",
+        "ES": "Vulgar insult (female genital reference)"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "ES"
+      ],
+      "description_zh": "在意大利、葡萄牙、巴西表示好运(辟邪)。但在西班牙，它是淫秽侮辱手势。",
+      "description_en": "In Italy, Portugal, Brazil means good luck. BUT in Spain it's a vulgar insult (reference to female genitals).",
+      "image_url": "",
+      "tags": [
+        "luck",
+        "rude_in_spain",
+        "cultural_difference"
+      ],
+      "meanings_zh": {
+        "IT": "好运（辟邪）",
+        "PT": "好运（辟邪）",
+        "BR": "好运（辟邪）",
+        "ES": "粗俗侮辱（暗指女性生殖器）"
+      }
+    },
+    {
+      "gesture_id": "come_here",
+      "name_zh": "过来/勾手指",
+      "name_en": "Come Here / Beckoning",
+      "category": "neutral",
+      "emoji": "🫳",
+      "countries": [
+        "CN",
+        "EU",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Come here (palm up, finger curling)",
+        "UK": "Come here (palm up, finger curling)",
+        "EU": "Come here (palm up, finger curling)",
+        "CN": "Come here (palm down, finger curling)",
+        "JP": "Come here (palm down, finger curling)",
+        "KR": "Come here (palm down, finger curling)"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "CN",
+        "JP",
+        "KR"
+      ],
+      "description_zh": "在美国、欧洲，手掌朝上、勾手指表示'过来'。但在中国、日本、韩国，手掌朝下、勾手指才表示'过来'。如果弄反了，可能表示'叫小狗'或侮辱。",
+      "description_en": "In US/EU: palm UP + curling finger = 'come here'. In China/Japan/Korea: palm DOWN + curling finger = 'come here'. Doing US style in Asia is like calling a dog!",
+      "image_url": "",
+      "tags": [
+        "cultural_difference",
+        "asian_vs_western"
+      ],
+      "meanings_zh": {
+        "US": "过来（手心朝上，手指弯曲）",
+        "UK": "过来（手心朝上，手指弯曲）",
+        "EU": "过来（手心朝上，手指弯曲）",
+        "CN": "过来（手心朝下，手指弯曲）",
+        "JP": "过来（手心朝下，手指弯曲）",
+        "KR": "过来（手心朝下，手指弯曲）"
+      }
+    },
+    {
+      "gesture_id": "stop_hand",
+      "name_zh": "停/手掌向前",
+      "name_en": "Stop / Halt",
+      "category": "neutral",
+      "emoji": "✋",
+      "countries": [
+        "CN",
+        "EU",
+        "IN",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Stop, halt",
+        "UK": "Stop, halt",
+        "EU": "Stop, halt",
+        "CN": "Stop, halt",
+        "JP": "Stop, halt",
+        "KR": "Stop, halt",
+        "IN": "Stop, halt (sometimes 'I understand')"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "全球通用，表示'停'。但在印度，有时也表示'我明白了'或'好的'。",
+      "description_en": "Universal gesture for 'stop'. In India, it can also mean 'I understand' or 'OK'.",
+      "image_url": "",
+      "tags": [
+        "universal",
+        "safety"
+      ],
+      "meanings_zh": {
+        "US": "停止、站住",
+        "UK": "停止、站住",
+        "EU": "停止、站住",
+        "CN": "停止、站住",
+        "JP": "停止、站住",
+        "KR": "停止、站住",
+        "IN": "停止、站住（有时表示'我明白了'）"
+      }
+    },
+    {
+      "gesture_id": "shaka_sign",
+      "name_zh": "沙卡手势",
+      "name_en": "Shaka Sign",
+      "category": "positive",
+      "emoji": "🤙",
+      "countries": [
+        "AU",
+        "BR",
+        "NZ",
+        "US",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Hang loose, relaxation, aloha spirit",
+        "AU": "Hang loose, surfing culture",
+        "NZ": "Hang loose, surfing culture",
+        "BR": "Hang loose, beach culture",
+        "ZA": "Hang loose, surfing culture"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "源自夏威夷，表示'放松、冲浪文化、阿罗哈精神'。在海滩文化中很常见。",
+      "description_en": "Originated in Hawaii, means 'hang loose, surfing culture, aloha spirit'. Common in beach cultures.",
+      "image_url": "",
+      "tags": [
+        "positive",
+        "beach_culture",
+        "aloha"
+      ],
+      "meanings_zh": {
+        "US": "放松、休闲、阿罗哈精神",
+        "AU": "放松、冲浪文化",
+        "NZ": "放松、冲浪文化",
+        "BR": "放松、海滩文化",
+        "ZA": "放松、冲浪文化"
+      }
+    },
+    {
+      "gesture_id": "crossed_fingers",
+      "name_zh": "十字手指/好运",
+      "name_en": "Crossed Fingers",
+      "category": "positive",
+      "emoji": "🤞",
+      "countries": [
+        "AU",
+        "EU",
+        "NZ",
+        "UK",
+        "US",
+        "VN"
+      ],
+      "meanings": {
+        "US": "Good luck, hope for best",
+        "UK": "Good luck, hope for best",
+        "EU": "Good luck, hope for best",
+        "AU": "Good luck, hope for best",
+        "NZ": "Good luck, hope for best"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "VN"
+      ],
+      "description_zh": "表示'祝好运'。源自基督教传统。在越南，交叉手指可能被视为女性生殖器象征，需谨慎。",
+      "description_en": "Means 'good luck'. Originates from Christian tradition. In Vietnam, it may be seen as vulgar (female genital reference).",
+      "image_url": "",
+      "tags": [
+        "luck",
+        "christian_origin"
+      ],
+      "meanings_zh": {
+        "US": "好运、祈求最好的结果",
+        "UK": "好运、祈求最好的结果",
+        "EU": "好运、祈求最好的结果",
+        "AU": "好运、祈求最好的结果",
+        "NZ": "好运、祈求最好的结果"
+      }
+    },
+    {
+      "gesture_id": "wrist_rub",
+      "name_zh": "手腕摩擦/金钱",
+      "name_en": "Wrist Rub / Money Gesture",
+      "category": "neutral",
+      "emoji": "💰",
+      "countries": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Money, expensive, 'show me the money'",
+        "UK": "Money, expensive",
+        "EU": "Money, expensive"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "摩擦手指和手腕，表示'钱'、'昂贵'。在商业谈判中常用。",
+      "description_en": "Rubbing fingers and wrist means 'money' or 'expensive'. Common in business negotiations.",
+      "image_url": "",
+      "tags": [
+        "money",
+        "business"
+      ],
+      "meanings_zh": {
+        "US": "钱、很贵、'给我钱'",
+        "UK": "钱、很贵",
+        "EU": "钱、很贵"
+      }
+    },
+    {
+      "gesture_id": "ear_pull",
+      "name_zh": "拉耳朵/意大利手势",
+      "name_en": "Ear Pull / Italian Hand Gesture",
+      "category": "neutral",
+      "emoji": "👂",
+      "countries": [
+        "IT",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "IT": "I'm not interested, 'my ass!' (rude)",
+        "US": "Italian meme (viral TikTok gesture)",
+        "UK": "Italian meme (viral TikTok gesture)"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "IT"
+      ],
+      "description_zh": "在意大利表示'我不感兴趣'或'放屁！'(粗鲁)。但在美国、英国，这只是病毒式传播的意大利手势梗。",
+      "description_en": "In Italy: 'I'm not interested' or 'my ass!' (rude). In US/UK: just a viral Italian meme from TikTok.",
+      "image_url": "",
+      "tags": [
+        "italian",
+        "meme",
+        "rude_in_italy"
+      ],
+      "meanings_zh": {
+        "IT": "我不感兴趣、'才怪！'（粗鲁）",
+        "US": "意大利梗（TikTok 病毒式手势）",
+        "UK": "意大利梗（TikTok 病毒式手势）"
+      }
+    },
+    {
+      "gesture_id": "nose_tap",
+      "name_zh": "敲鼻子/聪明",
+      "name_en": "Nose Tap / Wisdom Gesture",
+      "category": "positive",
+      "emoji": "👃",
+      "countries": [
+        "FR",
+        "IT",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "IT": "I'm smart, I understand (positive)",
+        "FR": "I'm smart, I understand (positive)",
+        "US": "I'm smart, 'that's clever'",
+        "UK": "I'm smart, 'that's clever'"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "轻敲鼻子表示'我很聪明'、'我懂了'。在意大利和法国是正面手势。",
+      "description_en": "Tapping nose means 'I'm smart' or 'I understand'. Positive gesture in Italy and France.",
+      "image_url": "",
+      "tags": [
+        "intelligence",
+        "positive"
+      ],
+      "meanings_zh": {
+        "IT": "我很聪明、我明白了（正面）",
+        "FR": "我很聪明、我明白了（正面）",
+        "US": "我很聪明、'真机灵'",
+        "UK": "我很聪明、'真机灵'"
+      }
+    },
+    {
+      "gesture_id": "forehead_tap",
+      "name_zh": "敲额头/愚蠢",
+      "name_en": "Forehead Tap / Stupid Gesture",
+      "category": "negative",
+      "emoji": "🤦",
+      "countries": [
+        "AU",
+        "EU",
+        "NZ",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "You're stupid, 'use your head'",
+        "UK": "You're stupid, 'use your head'",
+        "EU": "You're stupid, 'use your head'",
+        "AU": "You're stupid, 'use your head'",
+        "NZ": "You're stupid, 'use your head'"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "US",
+        "UK",
+        "AU",
+        "NZ",
+        "EU"
+      ],
+      "description_zh": "敲自己或别人的额头，表示'你真蠢'、'动动脑子'。具有侮辱性，慎用于陌生人。",
+      "description_en": "Tapping forehead means 'you're stupid' or 'use your head'. Insulting, be careful with strangers.",
+      "image_url": "",
+      "tags": [
+        "insult",
+        "rude"
+      ],
+      "meanings_zh": {
+        "US": "你很蠢、'动动脑子'",
+        "UK": "你很蠢、'动动脑子'",
+        "EU": "你很蠢、'动动脑子'",
+        "AU": "你很蠢、'动动脑子'",
+        "NZ": "你很蠢、'动动脑子'"
+      }
+    },
+    {
+      "gesture_id": "chin_flick",
+      "name_zh": "弹下巴/不感兴趣",
+      "name_en": "Chin Flick / Not Interested",
+      "category": "negative",
+      "emoji": "🙄",
+      "countries": [
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "meanings": {
+        "IT": "I'm not interested, go away",
+        "FR": "I'm not interested, go away",
+        "ES": "I'm not interested, go away"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "IT",
+        "FR",
+        "ES"
+      ],
+      "description_zh": "手掌向外，从下巴向外弹，表示'我不感兴趣'、'走开'。在南欧是常见拒绝手势。",
+      "description_en": "Palm out, flicking chin outward = 'I'm not interested' or 'go away'. Common rejection gesture in Southern Europe.",
+      "image_url": "",
+      "tags": [
+        "rejection",
+        "southern_europe"
+      ],
+      "meanings_zh": {
+        "IT": "我不感兴趣、走开",
+        "FR": "我不感兴趣、走开",
+        "ES": "我不感兴趣、走开"
+      }
+    },
+    {
+      "gesture_id": "hand_kiss",
+      "name_zh": "吻手礼",
+      "name_en": "Hand Kiss",
+      "category": "positive",
+      "emoji": "💋",
+      "countries": [
+        "ES",
+        "FR",
+        "HU",
+        "IT",
+        "PL",
+        "PT"
+      ],
+      "meanings": {
+        "IT": "Respect, admiration (chivalry)",
+        "FR": "Respect, admiration (chivalry)",
+        "ES": "Respect, admiration (chivalry)",
+        "PT": "Respect, admiration (chivalry)",
+        "PL": "Respect, admiration (chivalry)",
+        "HU": "Respect, admiration (chivalry)"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "轻吻手背，表示敬意、绅士风度。在南欧、东欧常见。在美英较少见，可能被视作过时或奇怪。",
+      "description_en": "Gently kissing the back of the hand = respect, chivalry. Common in Southern/Eastern Europe. Rare in US/UK (may seem outdated).",
+      "image_url": "",
+      "tags": [
+        "respect",
+        "chivalry",
+        "european"
+      ],
+      "meanings_zh": {
+        "IT": "尊敬、钦佩（骑士精神）",
+        "FR": "尊敬、钦佩（骑士精神）",
+        "ES": "尊敬、钦佩（骑士精神）",
+        "PT": "尊敬、钦佩（骑士精神）",
+        "PL": "尊敬、钦佩（骑士精神）",
+        "HU": "尊敬、钦佩（骑士精神）"
+      }
+    },
+    {
+      "gesture_id": "namaste",
+      "name_zh": "合十礼/印度问候",
+      "name_en": "Namaste / Anjali Mudra",
+      "category": "positive",
+      "emoji": "🙏",
+      "countries": [
+        "BD",
+        "IN",
+        "KH",
+        "LK",
+        "MM",
+        "NP",
+        "TH"
+      ],
+      "meanings": {
+        "IN": "Hello, thank you, respect",
+        "NP": "Hello, thank you, respect",
+        "LK": "Hello, thank you, respect",
+        "BD": "Hello, thank you, respect",
+        "TH": "Hello, thank you, respect (Wai)",
+        "KH": "Hello, thank you, respect (Sampeah)",
+        "MM": "Hello, thank you, respect"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "双手合十于胸前，表示问候、感谢、尊敬。在印度、尼泊尔、斯里兰卡、泰国、柬埔寨、缅甸等亚洲国家通用。",
+      "description_en": "Pressing palms together at chest = hello, thank you, respect. Universal in India, Nepal, Sri Lanka, Thailand, Cambodia, Myanmar.",
+      "image_url": "",
+      "tags": [
+        "greeting",
+        "asian",
+        "respect"
+      ],
+      "meanings_zh": {
+        "IN": "你好、感谢、尊敬",
+        "NP": "你好、感谢、尊敬",
+        "LK": "你好、感谢、尊敬",
+        "BD": "你好、感谢、尊敬",
+        "TH": "你好、感谢、尊敬（合十礼）",
+        "KH": "你好、感谢、尊敬（合十礼）",
+        "MM": "你好、感谢、尊敬"
+      }
+    },
+    {
+      "gesture_id": "bow",
+      "name_zh": "鞠躬/亚洲问候",
+      "name_en": "Bow / Ojigi",
+      "category": "positive",
+      "emoji": "🙇",
+      "countries": [
+        "CN",
+        "JP",
+        "KR",
+        "TW"
+      ],
+      "meanings": {
+        "JP": "Hello, respect, apology (Ojigi)",
+        "KR": "Hello, respect, apology (Insa)",
+        "CN": "Hello, respect, apology",
+        "TW": "Hello, respect, apology"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "弯腰鞠躬表示问候、尊敬、道歉。在日本、韩国、中国、中国台湾等东亚国家通用。鞠躬深度表示尊敬程度。",
+      "description_en": "Bending at waist = hello, respect, apology. Common in Japan, Korea, China, Taiwan. Depth of bow shows level of respect.",
+      "image_url": "",
+      "tags": [
+        "greeting",
+        "east_asian",
+        "respect"
+      ],
+      "meanings_zh": {
+        "JP": "你好、尊敬、道歉（鞠躬）",
+        "KR": "你好、尊敬、道歉（合十礼）",
+        "CN": "你好、尊敬、道歉",
+        "TW": "你好、尊敬、道歉"
+      }
+    },
+    {
+      "gesture_id": "vulcan_salute",
+      "name_zh": "瓦肯举手礼",
+      "name_en": "Vulcan Salute",
+      "category": "positive",
+      "emoji": "🖖",
+      "countries": [
+        "AU",
+        "EU",
+        "NZ",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Live long and prosper (Star Trek)",
+        "UK": "Live long and prosper (Star Trek)",
+        "EU": "Live long and prosper (Star Trek)",
+        "AU": "Live long and prosper (Star Trek)",
+        "NZ": "Live long and prosper (Star Trek)"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "手掌张开，中指和无名指分开，表示《星际迷航》中的'生生不息，繁荣昌盛'。在全球科幻粉丝中通用。",
+      "description_en": "Palm open, middle and ring fingers split = 'Live long and prosper' (Star Trek). Universal among sci-fi fans.",
+      "image_url": "",
+      "tags": [
+        "sci_fi",
+        "star_trek",
+        "pop_culture"
+      ],
+      "meanings_zh": {
+        "US": "生生不息，繁荣昌盛（《星际迷航》）",
+        "UK": "生生不息，繁荣昌盛（《星际迷航》）",
+        "EU": "生生不息，繁荣昌盛（《星际迷航》）",
+        "AU": "生生不息，繁荣昌盛（《星际迷航》）",
+        "NZ": "生生不息，繁荣昌盛（《星际迷航》）"
+      }
+    },
+    {
+      "gesture_id": "talk_to_hand",
+      "name_zh": "跟手掌说话",
+      "name_en": "Talk to the Hand",
+      "category": "rude",
+      "emoji": "🤚",
+      "countries": [
+        "AU",
+        "NZ",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "I'm not listening, shut up",
+        "UK": "I'm not listening, shut up",
+        "AU": "I'm not listening, shut up",
+        "NZ": "I'm not listening, shut up"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "US",
+        "UK",
+        "AU",
+        "NZ"
+      ],
+      "description_zh": "举起手掌对着对方，表示'我不听'、'闭嘴'。具有挑衅性，慎用于陌生人或正式场合。",
+      "description_en": "Raising palm to the other person = 'I'm not listening' or 'shut up'. Provocative, avoid with strangers or formal situations.",
+      "image_url": "",
+      "tags": [
+        "rude",
+        "provocative"
+      ],
+      "meanings_zh": {
+        "US": "我不在听、闭嘴",
+        "UK": "我不在听、闭嘴",
+        "AU": "我不在听、闭嘴",
+        "NZ": "我不在听、闭嘴"
+      }
+    },
+    {
+      "gesture_id": "air_quotes",
+      "name_zh": "空气引号",
+      "name_en": "Air Quotes",
+      "category": "neutral",
+      "emoji": "✍️",
+      "countries": [
+        "AU",
+        "EU",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Sarcasm, 'so-called', ironic",
+        "UK": "Sarcasm, 'so-called', ironic",
+        "EU": "Sarcasm, 'so-called', ironic",
+        "AU": "Sarcasm, 'so-called', ironic"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "在空中做引号手势，表示讽刺、'所谓的'、反语。在欧美常见。",
+      "description_en": "Making quote marks in air = sarcasm, 'so-called', ironic. Common in US/UK/EU.",
+      "image_url": "",
+      "tags": [
+        "sarcasm",
+        "irony"
+      ],
+      "meanings_zh": {
+        "US": "讽刺、'所谓的'、反讽",
+        "UK": "讽刺、'所谓的'、反讽",
+        "EU": "讽刺、'所谓的'、反讽",
+        "AU": "讽刺、'所谓的'、反讽"
+      }
+    },
+    {
+      "gesture_id": "slow_down",
+      "name_zh": "慢点/减速",
+      "name_en": "Slow Down / Chill",
+      "category": "neutral",
+      "emoji": "🐢",
+      "countries": [
+        "CN",
+        "EU",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Slow down, calm down, chill",
+        "UK": "Slow down, calm down, chill",
+        "EU": "Slow down, calm down, chill",
+        "CN": "Slow down, calm down",
+        "JP": "Slow down, calm down",
+        "KR": "Slow down, calm down"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "手掌向下，做按压动作，表示'慢点'、'冷静'、'放松'。全球通用。",
+      "description_en": "Palm down, pressing motion = 'slow down', 'calm down', 'chill'. Universal gesture.",
+      "image_url": "",
+      "tags": [
+        "universal",
+        "calm"
+      ],
+      "meanings_zh": {
+        "US": "慢下来、冷静、放松",
+        "UK": "慢下来、冷静、放松",
+        "EU": "慢下来、冷静、放松",
+        "CN": "慢下来、冷静",
+        "JP": "慢下来、冷静",
+        "KR": "慢下来、冷静"
+      }
+    },
+    {
+      "gesture_id": "expensive",
+      "name_zh": "昂贵/花钱",
+      "name_en": "Expensive / Costly",
+      "category": "neutral",
+      "emoji": "💸",
+      "countries": [
+        "CN",
+        "EU",
+        "JP",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Expensive, 'that costs a lot'",
+        "UK": "Expensive, 'that costs a lot'",
+        "EU": "Expensive, 'that costs a lot'",
+        "CN": "Expensive, 'that costs a lot'",
+        "JP": "Expensive, 'that costs a lot'"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "摩擦拇指和食指(或手掌)，表示'贵'、'花钱'。全球通用。",
+      "description_en": "Rubbing thumb and index finger (or palm) = 'expensive', 'costly'. Universal gesture.",
+      "image_url": "",
+      "tags": [
+        "money",
+        "universal"
+      ],
+      "meanings_zh": {
+        "US": "很贵、'那要花很多钱'",
+        "UK": "很贵、'那要花很多钱'",
+        "EU": "很贵、'那要花很多钱'",
+        "CN": "很贵、'那要花很多钱'",
+        "JP": "很贵、'那要花很多钱'"
+      }
+    },
+    {
+      "gesture_id": "drunk",
+      "name_zh": "醉酒/喝酒",
+      "name_en": "Drunk / Drinking",
+      "category": "neutral",
+      "emoji": "🍺",
+      "countries": [
+        "CN",
+        "EU",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Drunk, tipsy, 'had too much'",
+        "UK": "Drunk, tipsy, 'had too much'",
+        "EU": "Drunk, tipsy, 'had too much'",
+        "CN": "Drunk, tipsy, 'had too much'",
+        "JP": "Drunk, tipsy, 'had too much'",
+        "KR": "Drunk, tipsy, 'had too much'"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "手指做持杯状，靠近嘴边，或摇晃手指表示'醉了'。全球通用。",
+      "description_en": "Making drinking motion or wobbling finger = 'drunk', 'tipsy'. Universal gesture.",
+      "image_url": "",
+      "tags": [
+        "drinking",
+        "universal"
+      ],
+      "meanings_zh": {
+        "US": "喝醉了、微醺、'喝多了'",
+        "UK": "喝醉了、微醺、'喝多了'",
+        "EU": "喝醉了、微醺、'喝多了'",
+        "CN": "喝醉了、微醺、'喝多了'",
+        "JP": "喝醉了、微醺、'喝多了'",
+        "KR": "喝醉了、微醺、'喝多了'"
+      }
+    },
+    {
+      "gesture_id": "im_full",
+      "name_zh": "吃饱了",
+      "name_en": "I'm Full / Had Enough",
+      "category": "positive",
+      "emoji": "😋",
+      "countries": [
+        "CN",
+        "EU",
+        "IN",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "I'm full, delicious meal",
+        "UK": "I'm full, delicious meal",
+        "EU": "I'm full, delicious meal",
+        "CN": "I'm full, delicious meal",
+        "JP": "I'm full, delicious meal",
+        "KR": "I'm full, delicious meal",
+        "IN": "I'm full, delicious meal"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "轻拍肚子或做满足表情，表示'吃饱了'、'很好吃'。全球通用。",
+      "description_en": "Patting belly or satisfied expression = 'I'm full', 'delicious meal'. Universal gesture.",
+      "image_url": "",
+      "tags": [
+        "food",
+        "universal",
+        "positive"
+      ],
+      "meanings_zh": {
+        "US": "吃饱了、美味的饭菜",
+        "UK": "吃饱了、美味的饭菜",
+        "EU": "吃饱了、美味的饭菜",
+        "CN": "吃饱了、美味的饭菜",
+        "JP": "吃饱了、美味的饭菜",
+        "KR": "吃饱了、美味的饭菜",
+        "IN": "吃饱了、美味的饭菜"
+      }
+    },
+    {
+      "gesture_id": "quiet",
+      "name_zh": "安静/嘘",
+      "name_en": "Quiet / Shh",
+      "category": "neutral",
+      "emoji": "🤫",
+      "countries": [
+        "CN",
+        "EU",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Be quiet, shh",
+        "UK": "Be quiet, shh",
+        "EU": "Be quiet, shh",
+        "CN": "Be quiet, shh",
+        "JP": "Be quiet, shh",
+        "KR": "Be quiet, shh"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "食指放在嘴唇上，表示'安静'、'嘘'。全球通用。",
+      "description_en": "Index finger on lips = 'be quiet', 'shh'. Universal gesture.",
+      "image_url": "",
+      "tags": [
+        "universal",
+        "silence"
+      ],
+      "meanings_zh": {
+        "US": "安静、嘘",
+        "UK": "安静、嘘",
+        "EU": "安静、嘘",
+        "CN": "安静、嘘",
+        "JP": "安静、嘘",
+        "KR": "安静、嘘"
+      }
+    },
+    {
+      "gesture_id": "crazy",
+      "name_zh": "疯狂/神经病",
+      "name_en": "Crazy / Insane",
+      "category": "negative",
+      "emoji": "🤪",
+      "countries": [
+        "AU",
+        "EU",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Crazy, insane, 'you're nuts'",
+        "UK": "Crazy, insane, 'you're nuts'",
+        "EU": "Crazy, insane, 'you're nuts'",
+        "AU": "Crazy, insane, 'you're nuts'"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "US",
+        "UK",
+        "AU",
+        "EU"
+      ],
+      "description_zh": "用手指在太阳穴画圈，表示'疯了'、'神经病'。具有侮辱性，慎用于陌生人。",
+      "description_en": "Circling finger at temple = 'crazy', 'insane', 'you're nuts'. Insulting, avoid with strangers.",
+      "image_url": "",
+      "tags": [
+        "insult",
+        "rude"
+      ],
+      "meanings_zh": {
+        "US": "疯了、不正常、'你脑子有病'",
+        "UK": "疯了、不正常、'你脑子有病'",
+        "EU": "疯了、不正常、'你脑子有病'",
+        "AU": "疯了、不正常、'你脑子有病'"
+      }
+    },
+    {
+      "gesture_id": "i_dont_know",
+      "name_zh": "不知道/耸肩",
+      "name_en": "I Don't Know / Shrug",
+      "category": "neutral",
+      "emoji": "🤷",
+      "countries": [
+        "CN",
+        "EU",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "I don't know, no idea",
+        "UK": "I don't know, no idea",
+        "EU": "I don't know, no idea",
+        "CN": "I don't know, no idea",
+        "JP": "I don't know, no idea",
+        "KR": "I don't know, no idea"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "耸肩、手掌摊开、眉毛上扬，表示'我不知道'。全球通用。",
+      "description_en": "Shrugging shoulders, palms up, raised eyebrows = 'I don't know'. Universal gesture.",
+      "image_url": "",
+      "tags": [
+        "universal",
+        "confusion"
+      ],
+      "meanings_zh": {
+        "US": "我不知道、不清楚",
+        "UK": "我不知道、不清楚",
+        "EU": "我不知道、不清楚",
+        "CN": "我不知道、不清楚",
+        "JP": "我不知道、不清楚",
+        "KR": "我不知道、不清楚"
+      }
+    },
+    {
+      "gesture_id": "call_me",
+      "name_zh": "打电话/联系我",
+      "name_en": "Call Me / Contact Me",
+      "category": "neutral",
+      "emoji": "🤙",
+      "countries": [
+        "CN",
+        "EU",
+        "JP",
+        "KR",
+        "UK",
+        "US"
+      ],
+      "meanings": {
+        "US": "Call me, contact me",
+        "UK": "Call me, contact me",
+        "EU": "Call me, contact me",
+        "CN": "Call me, contact me",
+        "JP": "Call me, contact me",
+        "KR": "Call me, contact me"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "小拇指和拇指伸直(做电话状)，表示'打电话给我'、'保持联系'。全球通用。",
+      "description_en": "Pinky and thumb extended (like phone) = 'call me', 'stay in touch'. Universal gesture.",
+      "image_url": "",
+      "tags": [
+        "universal",
+        "communication"
+      ],
+      "meanings_zh": {
+        "US": "打电话、联系我",
+        "UK": "打电话、联系我",
+        "EU": "打电话、联系我",
+        "CN": "打电话、联系我",
+        "JP": "打电话、联系我",
+        "KR": "打电话、联系我"
+      }
+    },
+    {
+      "gesture_id": "wave",
+      "name_zh": "挥手",
+      "name_en": "Wave",
+      "category": "positive",
+      "emoji": "👋",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Hello or goodbye",
+        "CN": "打招呼或告别",
+        "JP": "挥手告别（不用于正式问候）",
+        "IT": "Ciao — 问候或告别",
+        "GR": "手心向外挥手可能被误解为'走开'",
+        "AE": "同性间友好问候，异性间避免"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "挥手是最常见的问候和告别手势。在大多数文化中表示友好，但在希腊，手心向外的挥手动作可能被误解为'走开'的命令。在伊斯兰文化中，异性之间的挥手应保持克制。",
+      "description_en": "Waving is the most common greeting and farewell gesture. Friendly in most cultures, but in Greece an outward-palm wave can be misread as 'go away'. In Islamic cultures, cross-gender waving should be restrained.",
+      "image_url": "",
+      "tags": [
+        "问候",
+        "告别",
+        "友好",
+        "greeting",
+        "farewell",
+        "friendly"
+      ],
+      "meanings_zh": {
+        "US": "你好或再见",
+        "CN": "打招呼或告别",
+        "JP": "挥手告别（不用于正式问候）",
+        "IT": "Ciao——问候或告别",
+        "GR": "手心向外挥手可能被误解为'走开'",
+        "AE": "同性间友好问候，异性间避免"
+      }
+    },
+    {
+      "gesture_id": "clap",
+      "name_zh": "鼓掌",
+      "name_en": "Clap",
+      "category": "positive",
+      "emoji": "👏",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IR",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Applause — appreciation",
+        "CN": "鼓掌表示赞赏或欢迎",
+        "JP": "拍手（拍手礼）— 神社祈祷时使用",
+        "IR": "慢拍可能表示嘲讽而非赞赏",
+        "RU": "有节奏的鼓掌表示高度赞赏"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "鼓掌在大多数文化中表示赞赏和支持。在日本，拍手（拍手礼）是神社祈祷的仪式动作。在俄罗斯，有节奏的集体鼓掌是对表演者最高敬意。注意：缓慢的讽刺性鼓掌在多国文化中表示嘲讽。",
+      "description_en": "Clapping signifies appreciation and support in most cultures. In Japan, rhythmic clapping (kashiwade) is a Shinto prayer ritual. In Russia, synchronized rhythmic clapping is the highest tribute to performers. Beware: slow sarcastic clapping conveys mockery across cultures.",
+      "image_url": "",
+      "tags": [
+        "鼓掌",
+        "赞赏",
+        "欢迎",
+        "applause",
+        "appreciation"
+      ],
+      "meanings_zh": {
+        "US": "鼓掌——赞赏",
+        "CN": "鼓掌表示赞赏或欢迎",
+        "JP": "拍手（拍手礼）— 神社祈祷时使用",
+        "IR": "慢拍可能表示嘲讽而非赞赏",
+        "RU": "有节奏的鼓掌表示高度赞赏"
+      }
+    },
+    {
+      "gesture_id": "fist_bump",
+      "name_zh": "碰拳",
+      "name_en": "Fist Bump",
+      "category": "positive",
+      "emoji": "👊",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Friendly greeting or celebration",
+        "CN": "碰拳表示默契或庆祝",
+        "JP": "西方影响的现代问候方式",
+        "SA": "保守文化中可能被视为过于随意",
+        "AE": "同性间可接受，但不如传统问候正式"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "碰拳是源自西方的现代友好问候方式，表示默契、团结或庆祝。在保守的中东文化中可能被视为过于随意，不宜用于正式场合。在亚洲年轻人中逐渐流行，但长辈面前应使用更传统的问候方式。",
+      "description_en": "The fist bump is a modern friendly greeting originating in the West, signaling solidarity or celebration. In conservative Middle Eastern cultures it may be seen as too casual for formal settings. Popular among Asian youth, but traditional greetings should be used with elders.",
+      "image_url": "",
+      "tags": [
+        "碰拳",
+        "问候",
+        "庆祝",
+        "greeting",
+        "celebration",
+        "modern"
+      ],
+      "meanings_zh": {
+        "US": "友好的问候或庆祝",
+        "CN": "碰拳表示默契或庆祝",
+        "JP": "西方影响的现代问候方式",
+        "SA": "保守文化中可能被视为过于随意",
+        "AE": "同性间可接受，但不如传统问候正式"
+      }
+    },
+    {
+      "gesture_id": "high_five",
+      "name_zh": "击掌",
+      "name_en": "High Five",
+      "category": "positive",
+      "emoji": "🙌",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Celebration or congratulations",
+        "CN": "击掌庆祝胜利或成就",
+        "JP": "西方影响的庆祝手势，年轻人使用",
+        "SA": "过于外向，正式场合不合适",
+        "IN": "印度文化中不常见， cricket 庆祝时使用"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "击掌是西方流行的庆祝手势，表示胜利、成就或默契。在亚洲文化中较为少见，在保守的中东文化中可能因过于外向而不适合正式场合。在印度主要在板球比赛中使用。",
+      "description_en": "The high five is a popular Western celebration gesture signaling victory, achievement, or solidarity. Less common in Asian cultures and may be too exuberant for formal Middle Eastern settings. In India, mainly used in cricket celebrations.",
+      "image_url": "",
+      "tags": [
+        "击掌",
+        "庆祝",
+        "胜利",
+        "celebration",
+        "victory"
+      ],
+      "meanings_zh": {
+        "US": "庆祝或祝贺",
+        "CN": "击掌庆祝胜利或成就",
+        "JP": "西方影响的庆祝手势，年轻人使用",
+        "SA": "过于外向，正式场合不合适",
+        "IN": "印度文化中不常见， cricket 庆祝时使用"
+      }
+    },
+    {
+      "gesture_id": "finger_heart",
+      "name_zh": "手指比心",
+      "name_en": "Finger Heart",
+      "category": "positive",
+      "emoji": "🫰",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "KR": "손가락 하트 — 流行文化爱心手势",
+        "CN": "手指比心 — 网络流行爱心手势",
+        "JP": "指ハート — K-pop 影响下的爱心",
+        "US": "流行文化手势，源自 K-pop",
+        "IT": "可能被误解为'钱'手势（捏手指）"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "手指比心是源自韩国流行文化的爱心手势，用拇指和食指交叉形成心形。在东亚年轻人中广泛流行。在意大利等地中海国家，相似的手势可能被误解为'你要什么？'的捏手指手势。",
+      "description_en": "The finger heart is a love gesture from Korean pop culture, formed by crossing thumb and index finger into a heart shape. Widely popular among East Asian youth. In Mediterranean countries like Italy, a similar gesture may be misread as the 'what do you want?' pinch.",
+      "image_url": "",
+      "tags": [
+        "比心",
+        "爱心",
+        "韩国",
+        "K-pop",
+        "heart",
+        "love",
+        "流行"
+      ],
+      "meanings_zh": {
+        "KR": "손가락 하트 — 流行文化爱心手势",
+        "CN": "手指比心 — 网络流行爱心手势",
+        "JP": "指ハート — K-pop 影响下的爱心",
+        "US": "流行文化手势，源自 K-pop",
+        "IT": "可能被误解为'钱'手势（捏手指）"
+      }
+    },
+    {
+      "gesture_id": "pinch_fingers",
+      "name_zh": "捏手指",
+      "name_en": "Pinched Fingers",
+      "category": "neutral",
+      "emoji": "🤌",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "ZA"
+      ],
+      "meanings": {
+        "IT": "Che vuoi? — '你想怎样？'",
+        "US": "意大利手势的刻板印象",
+        "BR": "表示'好吃'或'完美'",
+        "AE": "类似手势可能表示'等等'",
+        "CN": "可能被误解为'一点点'"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "捏手指是经典的意大利手势（Che vuoi?），表示'你想怎样？'、困惑或不耐烦。在巴西表示'好吃'或'完美'。在东亚文化中可能被误解为'一点点'。这个手势已成为意大利人的文化标志。",
+      "description_en": "The pinched fingers gesture is the classic Italian 'Che vuoi?' (What do you want?), expressing confusion or impatience. In Brazil it means 'delicious' or 'perfect'. In East Asian cultures it may be misread as 'a little bit'. It has become a cultural stereotype of Italians.",
+      "image_url": "",
+      "tags": [
+        "意大利",
+        "捏手指",
+        "困惑",
+        "Italian",
+        "pinch",
+        "confused"
+      ],
+      "meanings_zh": {
+        "IT": "Che vuoi？——'你想怎样？'",
+        "US": "意大利手势的刻板印象",
+        "BR": "表示'好吃'或'完美'",
+        "AE": "类似手势可能表示'等等'",
+        "CN": "可能被误解为'一点点'"
+      }
+    },
+    {
+      "gesture_id": "salute",
+      "name_zh": "敬礼",
+      "name_en": "Salute",
+      "category": "neutral",
+      "emoji": "🫡",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Military or respectful greeting",
+        "CN": "敬礼 — 军人或少先队员礼节",
+        "UK": "军事敬礼，平民不常用",
+        "JP": "敬礼 — 职场礼仪，服务员也使用",
+        "DE": "纳粹敬礼（斜举）被严禁，标准军礼正常",
+        "AE": "军事敬礼，平民间不常见"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "DE"
+      ],
+      "description_zh": "敬礼是军人和执法人员的正式礼节。在日本职场中，服务员和工作人员也用敬礼表示服务精神。在德国，任何类似纳粹敬礼的斜举手势都是违法行为，使用时须确保是标准军礼。",
+      "description_en": "Saluting is a formal courtesy for military and law enforcement. In Japanese workplaces, service staff also salute to show dedication. In Germany, any gesture resembling the Nazi salute (diagonal raised arm) is illegal — ensure you use the standard military salute.",
+      "image_url": "",
+      "tags": [
+        "敬礼",
+        "军礼",
+        "尊重",
+        "salute",
+        "military",
+        "respect"
+      ],
+      "meanings_zh": {
+        "US": "军事或尊敬的问候",
+        "CN": "敬礼 — 军人或少先队员礼节",
+        "UK": "军事敬礼，平民不常用",
+        "JP": "敬礼 — 职场礼仪，服务员也使用",
+        "DE": "纳粹敬礼（斜举）被严禁，标准军礼正常",
+        "AE": "军事敬礼，平民间不常见"
+      }
+    },
+    {
+      "gesture_id": "heart_hands",
+      "name_zh": "双手比心",
+      "name_en": "Heart Hands",
+      "category": "positive",
+      "emoji": "🫶",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Love and affection",
+        "CN": "双手比心 — 表达爱意",
+        "KR": "流行文化爱心手势",
+        "AE": "过于情感外露，保守场合不适合",
+        "SA": "异性间使用需谨慎"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "双手比心是用两只手围成心形的爱的手势，在社交媒体和流行文化中广泛使用。在保守的中东文化中，公开表达爱意可能不合适，异性之间使用需特别注意。",
+      "description_en": "Heart hands form a heart shape with both hands, widely used in social media and pop culture to express love. In conservative Middle Eastern cultures, public displays of affection may be inappropriate — use with caution across genders.",
+      "image_url": "",
+      "tags": [
+        "比心",
+        "爱心",
+        "爱意",
+        "heart",
+        "love",
+        "social"
+      ],
+      "meanings_zh": {
+        "US": "爱与喜爱",
+        "CN": "双手比心 — 表达爱意",
+        "KR": "流行文化爱心手势",
+        "AE": "过于情感外露，保守场合不适合",
+        "SA": "异性间使用需谨慎"
+      }
+    },
+    {
+      "gesture_id": "hand_shake",
+      "name_zh": "握手",
+      "name_en": "Handshake",
+      "category": "positive",
+      "emoji": "🤝",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Business greeting — firm handshake shows confidence",
+        "CN": "商务问候 — 力度适中表示尊重",
+        "JP": "握手已普及，但更倾向鞠躬",
+        "AE": "异性间握手需等对方先伸手",
+        "SA": "异性间通常不握手",
+        "IN": "异性间握手需谨慎，长辈用合十礼"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "SA",
+        "AE"
+      ],
+      "description_zh": "握手是西方商务文化中最标准的问候方式。力度适中的握手表示自信和尊重。在日本虽然已普及，但鞠躬仍是更传统的问候。在伊斯兰文化中，异性之间握手需等对方先伸手，在沙特异性间通常不握手。",
+      "description_en": "The handshake is the standard business greeting in Western culture. A firm handshake signals confidence and respect. In Japan, bowing remains more traditional though handshakes are accepted. In Islamic cultures, cross-gender handshakes require the other party to extend first; in Saudi Arabia, cross-gender handshakes are generally avoided.",
+      "image_url": "",
+      "tags": [
+        "握手",
+        "商务",
+        "问候",
+        "handshake",
+        "business",
+        "greeting"
+      ],
+      "meanings_zh": {
+        "US": "商务问候——有力握手表示自信",
+        "CN": "商务问候 — 力度适中表示尊重",
+        "JP": "握手已普及，但更倾向鞠躬",
+        "AE": "异性间握手需等对方先伸手",
+        "SA": "异性间通常不握手",
+        "IN": "异性间握手需谨慎，长辈用合十礼"
+      }
+    },
+    {
+      "gesture_id": "index_point",
+      "name_zh": "食指指向",
+      "name_en": "Index Finger Point",
+      "category": "neutral",
+      "emoji": "👉",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PH",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Pointing at things or indicating 'up'",
+        "CN": "用食指指人不礼貌，应用手掌示意",
+        "JP": "用手指指人非常失礼",
+        "PH": "用嘴唇指向比手指更礼貌",
+        "AE": "用手指指人不礼貌，应用右手手掌",
+        "BR": "用食指指人粗鲁，应用拳头或手掌"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "CN",
+        "JP",
+        "AE",
+        "SA",
+        "BR",
+        "IN"
+      ],
+      "description_zh": "用食指指向在西方常用于指示方向或物品，但用食指直接指人在多国文化中被视为粗鲁。在中国和日本应用手掌示意。在菲律宾，人们更习惯用嘴唇撅起指向。在阿拉伯文化中应用右手手掌。",
+      "description_en": "Pointing with the index finger is common in the West for directions or objects, but pointing directly at people is rude in many cultures. In China and Japan, use an open palm instead. In the Philippines, lip-pointing is more polite. In Arab cultures, use the right hand palm.",
+      "image_url": "",
+      "tags": [
+        "指向",
+        "食指",
+        "指示",
+        "pointing",
+        "rude",
+        "manners"
+      ],
+      "meanings_zh": {
+        "US": "指向某物或表示'上面'",
+        "CN": "用食指指人不礼貌，应用手掌示意",
+        "JP": "用手指指人非常失礼",
+        "PH": "用嘴唇指向比手指更礼貌",
+        "AE": "用手指指人不礼貌，应用右手手掌",
+        "BR": "用食指指人粗鲁，应用拳头或手掌"
+      }
+    },
+    {
+      "gesture_id": "raised_hand",
+      "name_zh": "张开手掌",
+      "name_en": "Raised Open Hand",
+      "category": "neutral",
+      "emoji": "✋",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Stop or high-five request",
+        "CN": "停止或举手",
+        "GR": "Moutza — 严重侮辱手势（掌心推向对方）",
+        "JP": "课堂举手发言",
+        "AE": "举手请求发言或引起注意",
+        "DE": "停止信号，但不宜与纳粹敬礼混淆"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "GR"
+      ],
+      "description_zh": "五指张开掌心向外，在多数文化中表示'停止'或举手发言。但在希腊，这个手势被称为'Moutza'，是严重的侮辱手势，等同于竖中指。在德国应避免与纳粹敬礼混淆。",
+      "description_en": "An open palm facing outward means 'stop' or raising hand in most cultures. But in Greece this is the 'Moutza' — a severe insult equivalent to the middle finger. In Germany, avoid confusion with the Nazi salute.",
+      "image_url": "",
+      "tags": [
+        "停止",
+        "举手",
+        "希腊",
+        "侮辱",
+        "stop",
+        "raise",
+        "Greece"
+      ],
+      "meanings_zh": {
+        "US": "停止或请求击掌",
+        "CN": "停止或举手",
+        "GR": "Moutza——严重侮辱手势（掌心推向对方）",
+        "JP": "课堂举手发言",
+        "AE": "举手请求发言或引起注意",
+        "DE": "停止信号，但不宜与纳粹敬礼混淆"
+      }
+    },
+    {
+      "gesture_id": "open_arms",
+      "name_zh": "张开双臂",
+      "name_en": "Open Arms",
+      "category": "positive",
+      "emoji": "👐",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Welcome or readiness to hug",
+        "CN": "张开双臂表示欢迎或开放态度",
+        "JP": "过于外向的肢体语言，正式场合不宜",
+        "BR": "热情的欢迎和拥抱",
+        "SA": "异性间张开双臂不合适",
+        "IN": "同性间友好，异性间应保持距离"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "张开双臂在西方和拉美文化中表示热情欢迎和开放态度。在东亚和伊斯兰文化中，这种大动作的肢体语言在正式场合或异性之间可能被视为过于外向或不当。",
+      "description_en": "Open arms signal warm welcome and openness in Western and Latin cultures. In East Asian and Islamic cultures, such expansive body language may be inappropriate in formal settings or across genders.",
+      "image_url": "",
+      "tags": [
+        "欢迎",
+        "拥抱",
+        "开放",
+        "welcome",
+        "hug",
+        "open"
+      ],
+      "meanings_zh": {
+        "US": "欢迎或准备拥抱",
+        "CN": "张开双臂表示欢迎或开放态度",
+        "JP": "过于外向的肢体语言，正式场合不宜",
+        "BR": "热情的欢迎和拥抱",
+        "SA": "异性间张开双臂不合适",
+        "IN": "同性间友好，异性间应保持距离"
+      }
+    },
+    {
+      "gesture_id": "love_you_gesture",
+      "name_zh": "我爱你手势",
+      "name_en": "ILY Sign (I Love You)",
+      "category": "positive",
+      "emoji": "🤟",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "ASL 'I love you' — thumb, index, pinky extended",
+        "CN": "摇滚手势，年轻人中流行",
+        "JP": "摇滚音乐手势，非手语",
+        "IT": "可能被误解为'恶魔角'手势",
+        "BR": "摇滚文化手势"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "ILY 手势源自美国手语（ASL），同时伸出拇指、食指和小指表示'我爱你'。在摇滚文化中也被广泛使用，但常与'恶魔角'手势混淆。在非英语国家通常被视为摇滚手势而非爱的表达。",
+      "description_en": "The ILY gesture originates from American Sign Language, with thumb, index, and pinky extended meaning 'I love you'. Also widely used in rock culture, but often confused with the 'horns' sign. In non-English countries it's typically seen as a rock gesture rather than an expression of love.",
+      "image_url": "",
+      "tags": [
+        "我爱你",
+        "手语",
+        "摇滚",
+        "ILY",
+        "love",
+        "ASL",
+        "rock"
+      ],
+      "meanings_zh": {
+        "US": "手语'我爱你'——拇指、食指、小指伸出",
+        "CN": "摇滚手势，年轻人中流行",
+        "JP": "摇滚音乐手势，非手语",
+        "IT": "可能被误解为'恶魔角'手势",
+        "BR": "摇滚文化手势"
+      }
+    },
+    {
+      "gesture_id": "point_at_you",
+      "name_zh": "指向你",
+      "name_en": "Point at You",
+      "category": "neutral",
+      "emoji": "🫵",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PH",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Directing attention to someone",
+        "CN": "用手指直接指人不礼貌",
+        "JP": "指人非常失礼",
+        "PH": "用嘴唇指向更礼貌",
+        "AE": "用右手手掌指示更得体",
+        "BR": "用手指指人粗鲁"
+      },
+      "danger_level": "warning",
+      "danger_countries": [
+        "CN",
+        "JP",
+        "AE",
+        "SA",
+        "BR",
+        "IN",
+        "PH"
+      ],
+      "description_zh": "食指直接指向某人在西方常用于引起注意，但在东亚、中东和拉美文化中被视为粗鲁和冒犯。应改用开放的手掌示意。在菲律宾，人们更习惯用嘴唇撅起指向。",
+      "description_en": "Pointing directly at someone with the index finger is used to get attention in the West, but is considered rude and offensive in East Asian, Middle Eastern, and Latin American cultures. Use an open palm instead. In the Philippines, lip-pointing is preferred.",
+      "image_url": "",
+      "tags": [
+        "指向",
+        "指人",
+        "粗鲁",
+        "pointing",
+        "rude",
+        "offensive"
+      ],
+      "meanings_zh": {
+        "US": "引导注意力到某人",
+        "CN": "用手指直接指人不礼貌",
+        "JP": "指人非常失礼",
+        "PH": "用嘴唇指向更礼貌",
+        "AE": "用右手手掌指示更得体",
+        "BR": "用手指指人粗鲁"
+      }
+    },
+    {
+      "gesture_id": "japanese_ok",
+      "name_zh": "日式OK手势",
+      "name_en": "Japanese OK Gesture",
+      "category": "positive",
+      "emoji": "🙆",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "JP": "双手在头顶围圈 — '没问题'",
+        "CN": "圈手表示OK",
+        "US": "OK 手势",
+        "BR": "OK 手势（可能被视为侮辱）",
+        "FR": "零或无价值",
+        "AE": "手势含义模糊，避免使用"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "日式OK手势（双手在头顶围成圆圈）在日本表示'没问题'或'可以'。这种全身手势在日本学校和职场中常见。在法国，类似的圆圈手势表示'零'或'无价值'。在巴西可能被视为侮辱。",
+      "description_en": "The Japanese OK gesture (arms forming a circle above the head) means 'no problem' or 'OK' in Japan. Common in schools and workplaces. In France, a similar circle gesture means 'zero' or 'worthless'. In Brazil it can be taken as an insult.",
+      "image_url": "",
+      "tags": [
+        "OK",
+        "日本",
+        "可以",
+        "Japanese",
+        "okay",
+        "circle"
+      ],
+      "meanings_zh": {
+        "JP": "双手在头顶围圈 — '没问题'",
+        "CN": "圈手表示OK",
+        "US": "OK 手势",
+        "BR": "OK 手势（可能被视为侮辱）",
+        "FR": "零或无价值",
+        "AE": "手势含义模糊，避免使用"
+      }
+    },
+    {
+      "gesture_id": "japanese_no",
+      "name_zh": "日式拒绝手势",
+      "name_en": "Japanese NO Gesture",
+      "category": "negative",
+      "emoji": "🙅",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IN",
+        "IT",
+        "JP",
+        "KR",
+        "MX",
+        "NG",
+        "NZ",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "JP": "双臂胸前交叉 — '不行'或'禁止'",
+        "CN": "双手交叉表示拒绝",
+        "US": "停止或不行",
+        "IT": "可能被理解为'到此为止'",
+        "BR": "表示否定或结束"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "双臂在胸前交叉成X形是日本特有的'不行'手势，常用于礼貌地表达拒绝或禁止。在西方文化中可能被理解为'停止'或'到此为止'。这是日本日常生活中最常见的否定表达方式之一。",
+      "description_en": "Arms crossed in an X shape in front of the chest is a uniquely Japanese gesture for 'no' or 'forbidden', used to politely express refusal. In Western cultures it may be interpreted as 'stop' or 'enough'. It's one of the most common negative expressions in daily Japanese life.",
+      "image_url": "",
+      "tags": [
+        "不行",
+        "拒绝",
+        "日本",
+        "禁止",
+        "no",
+        "Japanese",
+        "refuse",
+        "cross"
+      ],
+      "meanings_zh": {
+        "JP": "双臂胸前交叉 — '不行'或'禁止'",
+        "CN": "双手交叉表示拒绝",
+        "US": "停止或不行",
+        "IT": "可能被理解为'到此为止'",
+        "BR": "表示否定或结束"
+      }
+    },
+    {
+      "gesture_id": "raise_hand",
+      "name_zh": "举手",
+      "name_en": "Raise Hand",
+      "category": "neutral",
+      "emoji": "🙋",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Volunteering or asking a question",
+        "CN": "课堂举手发言",
+        "JP": "举手表示在场或要发言",
+        "AE": "举手请求注意或发言",
+        "IN": "课堂和会议中举手发言",
+        "DE": "举手请求发言（避免类似纳粹敬礼的姿势）"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "举手是全球通用的请求发言或表示在场的手势。在课堂和会议中被广泛使用。在德国，举手时应确保是完整的举手动作而非斜举，以避免与被禁止的纳粹敬礼混淆。",
+      "description_en": "Raising a hand is a universally understood gesture to request to speak or indicate presence. Widely used in classrooms and meetings. In Germany, ensure it's a full arm raise rather than a diagonal extension to avoid resemblance to the banned Nazi salute.",
+      "image_url": "",
+      "tags": [
+        "举手",
+        "发言",
+        "提问",
+        "raise",
+        "hand",
+        "volunteer"
+      ],
+      "meanings_zh": {
+        "US": "自告奋勇或提问",
+        "CN": "课堂举手发言",
+        "JP": "举手表示在场或要发言",
+        "AE": "举手请求注意或发言",
+        "IN": "课堂和会议中举手发言",
+        "DE": "举手请求发言（避免类似纳粹敬礼的姿势）"
+      }
+    },
+    {
+      "gesture_id": "palms_up",
+      "name_zh": "掌心向上",
+      "name_en": "Palms Up",
+      "category": "neutral",
+      "emoji": "🤲",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Asking, begging, or 'I don't know'",
+        "CN": "无奈、乞求或祈求",
+        "JP": "双手向上表示恳求或无奈",
+        "IT": "配合耸肩表示'有什么办法？'",
+        "AE": "乞讨或请求的姿势",
+        "IN": "祈祷或恳求的姿势"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "双手掌心向上在多数文化中表示恳求、无奈或'不知道'。在意大利常配合耸肩使用，表示'有什么办法呢？'。在印度和伊斯兰文化中也是祈祷的姿势。这是一个普遍温和的手势，较少引起误解。",
+      "description_en": "Palms facing upward generally signifies pleading, helplessness, or 'I don't know' across cultures. In Italy it's often paired with a shrug meaning 'what can you do?'. In India and Islamic cultures it's also a prayer posture. A generally mild gesture with little risk of misunderstanding.",
+      "image_url": "",
+      "tags": [
+        "掌心向上",
+        "恳求",
+        "无奈",
+        "祈祷",
+        "palms",
+        "beg",
+        "pray"
+      ],
+      "meanings_zh": {
+        "US": "询问、乞求或'我不知道'",
+        "CN": "无奈、乞求或祈求",
+        "JP": "双手向上表示恳求或无奈",
+        "IT": "配合耸肩表示'有什么办法？'",
+        "AE": "乞讨或请求的姿势",
+        "IN": "祈祷或恳求的姿势"
+      }
+    },
+    {
+      "gesture_id": "muscle_flex",
+      "name_zh": "秀肌肉",
+      "name_en": "Flexed Biceps",
+      "category": "positive",
+      "emoji": "💪",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Strength, power, or motivation",
+        "CN": "力量、健身或加油",
+        "JP": "加油或展示力量",
+        "KR": "力量或帅气",
+        "AE": "展示力量，正式场合不宜",
+        "BR": "力量或鼓励"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "屈臂秀肌肉是全球通用的展示力量和自信的手势。在健身文化和社交媒体中广泛使用。在正式场合和保守文化中可能显得过于张扬，但在多数语境下是正面的鼓励手势。",
+      "description_en": "Flexing the biceps is a universally understood gesture of strength and confidence. Widely used in fitness culture and social media. May appear too boastful in formal settings or conservative cultures, but is generally a positive gesture of encouragement.",
+      "image_url": "",
+      "tags": [
+        "肌肉",
+        "力量",
+        "健身",
+        "加油",
+        "muscle",
+        "strength",
+        "flex"
+      ],
+      "meanings_zh": {
+        "US": "力量、权力或激励",
+        "CN": "力量、健身或加油",
+        "JP": "加油或展示力量",
+        "KR": "力量或帅气",
+        "AE": "展示力量，正式场合不宜",
+        "BR": "力量或鼓励"
+      }
+    },
+    {
+      "gesture_id": "no_good",
+      "name_zh": "摆手拒绝",
+      "name_en": "Wave Off",
+      "category": "negative",
+      "emoji": "🫷",
+      "countries": [
+        "AE",
+        "AU",
+        "BD",
+        "BR",
+        "CN",
+        "DE",
+        "ES",
+        "EU",
+        "FR",
+        "GR",
+        "HU",
+        "IN",
+        "IT",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MM",
+        "MX",
+        "NG",
+        "NP",
+        "NZ",
+        "PL",
+        "PT",
+        "RU",
+        "SA",
+        "TH",
+        "TR",
+        "TW",
+        "UK",
+        "US",
+        "VN",
+        "ZA"
+      ],
+      "meanings": {
+        "US": "Waving away — 'no thanks' or dismissal",
+        "CN": "摆手表示不用了或拒绝",
+        "JP": "手刀横切表示'不行'",
+        "IT": "摆手表示不需要或拒绝",
+        "AE": "用右手摆手拒绝",
+        "IN": "摆手表示'不用了'"
+      },
+      "danger_level": "safe",
+      "danger_countries": [],
+      "description_zh": "摆手拒绝是多数文化中礼貌地表达'不用了'或'不需要'的手势。在日本常配合手刀横切动作。在阿拉伯文化中应使用右手摆手。这是一个普遍理解且较少引起误解的拒绝方式。",
+      "description_en": "Waving off is a polite way to say 'no thanks' or 'not needed' across most cultures. In Japan it's often accompanied by a horizontal hand-chop motion. In Arab cultures, use the right hand to wave off. A universally understood and low-misunderstanding way to decline.",
+      "image_url": "",
+      "tags": [
+        "拒绝",
+        "摆手",
+        "不用了",
+        "wave",
+        "off",
+        "decline",
+        "no"
+      ],
+      "meanings_zh": {
+        "US": "挥手——'不用了'或拒绝",
+        "CN": "摆手表示不用了或拒绝",
+        "JP": "手刀横切表示'不行'",
+        "IT": "摆手表示不需要或拒绝",
+        "AE": "用右手摆手拒绝",
+        "IN": "摆手表示'不用了'"
+      }
+    }
+  ]
+}
